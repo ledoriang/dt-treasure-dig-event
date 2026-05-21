@@ -1,0 +1,32 @@
+{
+  "snippet_index": 5,
+  "snippet_number": 6,
+  "image_name": "tile_00005.jpeg",
+  "image_path": "luna_map\\Luna Scroll Viewer_files\\tile_00005.jpeg",
+  "columns": {
+    "start": 16,
+    "end": 16,
+    "count": 1
+  },
+  "rows": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "saved_at": "2026-05-18T23:11:03"
+}

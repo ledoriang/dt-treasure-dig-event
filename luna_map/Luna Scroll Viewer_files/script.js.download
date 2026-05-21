@@ -1,0 +1,42 @@
+const container = document.getElementById("container");
+
+const totalImages = 560; // change this
+
+for (let i = 0; i < totalImages; i++) {
+  const img = document.createElement("img");
+
+  const num = String(i).padStart(5, "0");
+
+  if (i === 0) {
+    // 👇 FIRST IMAGE loads immediately
+    img.src = `images/tile_${num}.jpeg`;
+    img.classList.add("loaded");
+  } else {
+    img.dataset.src = `images/tile_${num}.jpeg`;
+  }
+
+  container.appendChild(img);
+}
+
+// Lazy loading
+const images = document.querySelectorAll("img[data-src]");
+
+const observer = new IntersectionObserver((entries, obs) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const img = entry.target;
+
+      img.src = img.dataset.src;
+
+      img.onload = () => {
+        img.classList.add("loaded");
+      };
+
+      obs.unobserve(img);
+    }
+  });
+}, {
+  rootMargin: "300px" // preload before entering screen
+});
+
+images.forEach(img => observer.observe(img));

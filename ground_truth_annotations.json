@@ -1,0 +1,506 @@
+{
+    "tile_00000.jpeg": {
+        "description": "First 8 columns (layers 0-7) of tile_00000 with correct manual classifications",
+        "columns": 8,
+        "rows": 6,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 0 - All clear",
+                "tiles": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            {
+                "col": 1,
+                "label": "Layer 1",
+                "tiles": [
+                    1,
+                    0,
+                    2,
+                    0,
+                    1,
+                    1
+                ]
+            },
+            {
+                "col": 2,
+                "label": "Layer 2",
+                "tiles": [
+                    0,
+                    1,
+                    2,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "col": 3,
+                "label": "Layer 3",
+                "tiles": [
+                    1,
+                    1,
+                    1,
+                    2,
+                    1,
+                    2
+                ]
+            },
+            {
+                "col": 4,
+                "label": "Layer 4",
+                "tiles": [
+                    1,
+                    1,
+                    0,
+                    2,
+                    1,
+                    1
+                ]
+            },
+            {
+                "col": 5,
+                "label": "Layer 5",
+                "tiles": [
+                    2,
+                    0,
+                    0,
+                    2,
+                    2,
+                    1
+                ]
+            },
+            {
+                "col": 6,
+                "label": "Layer 6",
+                "tiles": [
+                    1,
+                    0,
+                    1,
+                    1,
+                    2,
+                    1
+                ]
+            },
+            {
+                "col": 7,
+                "label": "Layer 7",
+                "tiles": [
+                    0,
+                    2,
+                    1,
+                    1,
+                    1,
+                    2
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data arranged as 6 rows × 8 columns matrix for clarity",
+            "rows": [
+                [
+                    0,
+                    1,
+                    0,
+                    1,
+                    1,
+                    2,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    2,
+                    2,
+                    1,
+                    0,
+                    0,
+                    1,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    2,
+                    2,
+                    2,
+                    1,
+                    1
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    1
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    2,
+                    1,
+                    1,
+                    1,
+                    2
+                ]
+            ]
+        }
+    },
+    "tile_00199.jpeg": {
+        "description": "Single column (layer 358 in global 6x1000 grid) from tile_00199 with fog visibility effects",
+        "columns": 1,
+        "rows": 6,
+        "layer_number": 358,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 358 - Dirt, greens, rocket (dark visibility)",
+                "tiles": [
+                    2,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data as 6 rows × 1 column",
+            "rows": [
+                [
+                    2
+                ],
+                [
+                    1
+                ],
+                [
+                    1
+                ],
+                [
+                    1
+                ],
+                [
+                    1
+                ],
+                [
+                    1
+                ]
+            ]
+        }
+    },
+    "tile_00220.jpeg": {
+        "description": "Single column (layer 392 in global 6x1000 grid) from tile_00220 with fog visibility effects",
+        "columns": 1,
+        "rows": 6,
+        "layer_number": 392,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 392 - Dirt, blue star (dark vis), clear, greens",
+                "tiles": [
+                    2,
+                    1,
+                    0,
+                    2,
+                    1,
+                    1
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data as 6 rows × 1 column",
+            "rows": [
+                [
+                    2
+                ],
+                [
+                    1
+                ],
+                [
+                    0
+                ],
+                [
+                    2
+                ],
+                [
+                    1
+                ],
+                [
+                    1
+                ]
+            ]
+        }
+    },
+    "tile_00557.jpeg": {
+        "description": "Single column (layer 997 in global 6x1000 grid) with blue stars and fog visibility",
+        "columns": 1,
+        "rows": 6,
+        "layer_number": 997,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 997 - Blue stars on grass, dirt, mixed fog/clear",
+                "tiles": [
+                    "1S_blue",
+                    1,
+                    "1S_blue",
+                    2,
+                    2,
+                    1
+                ],
+                "visibility": [
+                    "fog",
+                    "clear",
+                    "fog",
+                    "fog",
+                    "fog",
+                    "fog"
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data as 6 rows x 1 column",
+            "rows": [
+                [
+                    "1S_blue"
+                ],
+                [
+                    1
+                ],
+                [
+                    "1S_blue"
+                ],
+                [
+                    2
+                ],
+                [
+                    2
+                ],
+                [
+                    1
+                ]
+            ]
+        }
+    },
+    "tile_00505.jpeg": {
+        "description": "Single column (layer 905 in global 6x1000 grid) with rocket and blue star on grass",
+        "columns": 1,
+        "rows": 6,
+        "layer_number": 905,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 905 - Dirt plus grass items (rocket, blue star)",
+                "tiles": [
+                    2,
+                    2,
+                    1,
+                    "1R",
+                    1,
+                    "1S_blue"
+                ],
+                "visibility": [
+                    "fog",
+                    "fog",
+                    "fog",
+                    "clear",
+                    "fog",
+                    "fog"
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data as 6 rows x 1 column",
+            "rows": [
+                [
+                    2
+                ],
+                [
+                    2
+                ],
+                [
+                    1
+                ],
+                [
+                    "1R"
+                ],
+                [
+                    1
+                ],
+                [
+                    "1S_blue"
+                ]
+            ]
+        }
+    },
+    "tile_00558.jpeg": {
+        "description": "Four columns (layers 998-1001 near end of first loop) with dirt, grass, items, and mixed fog/clear visibility",
+        "columns": 4,
+        "rows": 6,
+        "layer_number": 998,
+        "data": [
+            {
+                "col": 0,
+                "label": "Layer 998 - Dirt with blue star, mostly clear",
+                "tiles": [
+                    2,
+                    0,
+                    0,
+                    0,
+                    2,
+                    "1S_blue"
+                ],
+                "visibility": [
+                    "clear",
+                    "clear",
+                    "clear",
+                    "clear",
+                    "clear",
+                    "fog"
+                ]
+            },
+            {
+                "col": 1,
+                "label": "Layer 999 - Chest and dirt mixed, fog start",
+                "tiles": [
+                    0,
+                    "C",
+                    2,
+                    0,
+                    1,
+                    0
+                ],
+                "visibility": [
+                    "fog",
+                    "clear",
+                    "clear",
+                    "clear",
+                    "clear",
+                    "fog"
+                ]
+            },
+            {
+                "col": 2,
+                "label": "Layer 1000 - Grass with gold star, mostly fogged",
+                "tiles": [
+                    1,
+                    0,
+                    2,
+                    0,
+                    "1S_gold",
+                    1
+                ],
+                "visibility": [
+                    "fog",
+                    "fog",
+                    "clear",
+                    "clear",
+                    "clear",
+                    "fog"
+                ]
+            },
+            {
+                "col": 3,
+                "label": "Layer 1001 - Grass dominant with fog transitions",
+                "tiles": [
+                    0,
+                    1,
+                    2,
+                    1,
+                    1,
+                    1
+                ],
+                "visibility": [
+                    "fog",
+                    "fog",
+                    "fog",
+                    "clear",
+                    "fog",
+                    "fog"
+                ]
+            }
+        ],
+        "matrix_view": {
+            "description": "Same data arranged as 6 rows x 4 columns",
+            "rows": [
+                [
+                    2,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    "C",
+                    0,
+                    1
+                ],
+                [
+                    0,
+                    2,
+                    2,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                [
+                    2,
+                    1,
+                    "1S_gold",
+                    1
+                ],
+                [
+                    "1S_blue",
+                    0,
+                    1,
+                    1
+                ]
+            ]
+        }
+    },
+    "notes": {
+        "purpose": "Ground truth manual classifications for algorithm validation and calibration",
+        "tile_type_legend": {
+            "0": "Open/Clear (0 shovels)",
+            "1": "Green (1 shovel)",
+            "2": "Dirt (2 shovels)",
+            "C": "Chest (0 shovels)"
+        },
+        "item_label_legend": {
+            "1": "Green with no special item",
+            "1B": "Green with bomb",
+            "1R": "Green with rocket",
+            "1S_blue": "Green with blue star",
+            "1S_gold": "Green with gold star"
+        },
+        "item_constraints": "Bomb, rocket, blue star, and gold star can only appear on green terrain. If only 1/green is specified, it means no special item is present.",
+        "darkened_visibility": "Tiles may appear darker/less visible in Luna Scroll Viewer than in template images due to unrevealed state (fog overlay). This affects brightness and color channels. Same terrain/items look different when fogged vs revealed.",
+        "data_collection_notes": "Multiple snippets used to capture visibility state variations (fogged and non-fogged). Layer numbers refer to columns in the global 6x1000 treasure map grid."
+    }
+}
